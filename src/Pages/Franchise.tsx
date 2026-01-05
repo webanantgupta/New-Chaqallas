@@ -11,10 +11,18 @@ const Franchise = () => {
   const [loading, setLoading] = useState(false);
   const [captcha, setCaptcha] = useState<string | null>(null);
   const recaptchaRef = useRef<ReCAPTCHAType | null>(null);
+const siteKey = import.meta.env.VITE_SITE_KEY;
+
+
 
   useEffect(() => {
     setisClient(true);
   }, []);
+
+  if(!siteKey){
+    console.log("Error in recaptcha");
+    return null;
+  }
 
   const handleChange = (value: string | null) => {
     setCaptcha(value);
@@ -333,7 +341,7 @@ const Franchise = () => {
                         <ReCAPTCHA
                           ref={recaptchaRef}
                           className="franchise_captcha"
-                          sitekey={import.meta.env.VITE_SITE_KEY}
+                          sitekey={siteKey}
                           onChange={handleChange}
                         />
                       )}

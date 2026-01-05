@@ -8,15 +8,19 @@ import { motion } from "framer-motion";
 
 const Contact = () => {
   const [isClient, setisClient] = useState(false);
-
+const siteKey = import.meta.env.VITE_SITE_KEY
   const [loading, setLoading] = useState(false);
   const [captcha, setCaptcha] = useState<string | null>(null);
   const recaptchaRef = useRef<ReCAPTCHAType | null>(null);
 
   useEffect(() => {
     setisClient(true);
-  });
+  },[]);
 
+  if(!siteKey){
+    console.log("Error in recaptcha");
+    return null;
+  }
   const handleChange = (value: string | null) => {
     setCaptcha(value);
   };
@@ -305,7 +309,7 @@ const Contact = () => {
                         <ReCAPTCHA
                           ref={recaptchaRef}
                           className="captcha"
-                          sitekey={import.meta.env.VITE_SITE_KEY}
+                          sitekey={siteKey}
                           onChange={handleChange}
                         />
                       )}
