@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chaqallas - Garam Chai, Naram Baatein </title>
+  <link rel="stylesheet" id="wpml-blocks-css" href="css/styles.css" media="all">
+  <link rel="stylesheet" id="wpml-legacy-dropdown-0-css" href="css/style.min.css" media="all">
+  <link rel="stylesheet" id="app/0-css" href="css/app.47cdbf.css" media="all">
+  <script src="js/script.min.js" id="wpml-legacy-dropdown-0-js"></script>
+  <!-- <meta name="generator" content="WPML ver:4.6.4 stt:37,1,4;"> -->
+  <link rel="icon" href="/favicon.png" sizes="32x32">
+  <link rel="icon" href="/favicon.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/favicon.png">
+
+  <meta name="description"
+    content="Chaqallas is a chai café in Lucknow inspired by tehzeeb and nostalgia. Signature chai, fresh shawarmas, snacks, and warm conversations." />
+
+  <meta property="og:title" content="Chaqallas – A Slice of Lucknow’s Tehzeeb & Chai Culture" />
+  <meta property="og:description"
+    content="More than a chai café. Chaqallas brings together nostalgia, signature chai, fresh shawarmas, and warm conversations in the heart of Lucknow." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://chaqallas.vercel.app/" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image" content="https://chaqallas.vercel.app/favicon.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chaqallas – Where Chai Meets Tehzeeb" />
+  <meta name="twitter:description"
+    content="A chai café rooted in Lucknow’s warmth. Signature blends, shawarmas, snacks & soulful conversations." />
+  <meta name="twitter:image" content="https://chaqallas.vercel.app/favicon.png" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://chaqallas.vercel.app/" />
+
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+  <script src="js/wp-polyfill-inert.min.js" id="wp-polyfill-inert-js"></script>
+  <script src="js/regenerator-runtime.min.js" id="regenerator-runtime-js"></script>
+  <script src="js/wp-polyfill.min.js" id="wp-polyfill-js"></script>
+  <!-- <script src="js/index_2.js" id="wpcf7-recaptcha-js"></script> -->
+  <script src="js/lodash.min.js" id="lodash-js"></script>
+
+  <script src="js/495.b75d82.js" id="app/0-js"></script>
+  <script src="js/69.ae003c.js" id="app/1-js"></script>
+  <script src="js/679.83c1e8.js" id="app/2-js"></script>
+  <script src="js/app.f8668a.js" id="app/3-js"></script>
+  <script src="jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+    crossorigin="anonymous"></script>
+  <script>
+    jQuery(document).ready(function ($) {
+      $('.plate').hover(
+        function () {
+          // Hover-in event
+          var hoverSrc = $(this).data('image');
+          jQuery(".plate_images_hover img").attr('src', hoverSrc);
+          jQuery(".plate_images_hover").css('transform', 'translateX(50%)'); // Adjust the value as needed
+        },
+        function () {
+          // Hover-out event
+          var originalSrc = $(this).data('image');
+          jQuery(".plate_images_hover img").attr('src', originalSrc);
+          jQuery(".plate_images_hover").css('transform', 'translateX(0)');
+        }
+      );
+    });
+    jQuery(".plate_images_hover img").css("left", "0%");
+    jQuery(".plate").on("mouseenter", function () {
+      var image = jQuery(this).data("image");
+      jQuery(".plate_images_hover img").attr("src", image);
+      jQuery(".plate_images_hover").css('transform', 'translate(-50%, -50%)');
+    });
+    jQuery(".plate").on("mouseleave", function () {
+      var image = jQuery(this).data("image");
+      jQuery(".plate_images_hover img").attr("src", image);
+      jQuery(".plate_images_hover").css('transform', 'translate(-50%, -50%)');
+
+    });
+  </script>
+</body>
+
+</html>
